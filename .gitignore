@@ -1,2 +1,6 @@
 .DS_Store
 .cache/
+
+# IDE settings
+.idea
+.vscode
